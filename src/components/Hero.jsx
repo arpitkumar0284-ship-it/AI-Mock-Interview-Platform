@@ -1,4 +1,5 @@
 import FeatureCard from "./FeatureCard";
+import { FaRobot, FaBolt, FaChartLine } from "react-icons/fa";
 function Hero() {
   return (
     <section className="max-w-3xl text-center mt-16">
@@ -20,16 +21,19 @@ function Hero() {
     </div>
     <div className="flex gap-6 justify-center mt-10">
   <FeatureCard
+    icon={<FaRobot className="text-4xl text-purple-600 mb-4" />}
     title="AI Questions"
     description="Generate interview questions using AI."
   />
 
   <FeatureCard
+    icon={<FaBolt className="text-4xl text-purple-600 mb-4" />}
     title="Instant Feedback"
     description="Receive detailed AI feedback after every interview."
   />
 
   <FeatureCard
+    icon={<FaChartLine className="text-4xl text-purple-600 mb-4" />}
     title="Track Progress"
     description="Monitor your interview performance and improve over time."
   />
