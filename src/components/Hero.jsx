@@ -1,3 +1,4 @@
+import FeatureCard from "./FeatureCard";
 function Hero() {
   return (
     <section className="max-w-3xl text-center mt-16">
@@ -17,6 +18,22 @@ function Hero() {
     Learn More
   </button>
     </div>
+    <div className="flex gap-6 justify-center mt-10">
+  <FeatureCard
+    title="AI Questions"
+    description="Generate interview questions using AI."
+  />
+
+  <FeatureCard
+    title="Instant Feedback"
+    description="Receive detailed AI feedback after every interview."
+  />
+
+  <FeatureCard
+    title="Track Progress"
+    description="Monitor your interview performance and improve over time."
+  />
+</div>
     </section>
   )
 }
